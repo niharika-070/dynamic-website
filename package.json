@@ -1,0 +1,15 @@
+{
+  "name": "dynamic-website",
+  "version": "1.0.0",
+  "description": "Dynamic website deployed on AWS EC2",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "Your Name",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
